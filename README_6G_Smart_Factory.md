@@ -31,7 +31,7 @@ This section presents network-performance indicators and distributions, includin
 - Record counts across High, Medium, and Low network-quality categories.
 - KPI cards for high-quality records, latency, and packet loss.
 
-![Network performance overview](assets/dashboard_screenshots/01_network_performance.png)
+![Network performance overview](https://drive.google.com/file/d/1lD_0u37lN_mjjZqnRddOPsDiCJHDkxq5/view?usp=drive_link)
 
 ### 3.2 Network vs Efficiency Dashboard
 
